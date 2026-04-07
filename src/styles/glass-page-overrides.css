@@ -1,0 +1,364 @@
+/**
+ * 玻璃拟态 + 流体背景下的页面级覆盖（配合各页 scoped 样式，使用 !important 保证生效）
+ * 仅样式；不修改任何 Vue/JS/HTML 结构。
+ */
+
+/* ========== BasicLayout ========== */
+.basic-layout {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+/* ========== 顶栏 GlobalHeader ========== */
+.header .header-content {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) saturate(1.15) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(1.15) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  border-radius: 32px !important;
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.1) !important;
+}
+
+.header .header-content:hover {
+  border-color: rgba(255, 255, 255, 0.45) !important;
+  box-shadow: 0 12px 40px rgba(14, 116, 179, 0.15) !important;
+}
+
+.header .menu-item:hover {
+  box-shadow: 0 4px 16px rgba(14, 165, 233, 0.2) !important;
+}
+
+.header .menu-item-selected {
+  background: linear-gradient(
+    135deg,
+    rgba(14, 165, 233, 0.28) 0%,
+    rgba(59, 130, 246, 0.22) 100%
+  ) !important;
+  box-shadow: 0 4px 16px rgba(14, 165, 233, 0.18) !important;
+}
+
+.header .menu-item-selected::after {
+  background: linear-gradient(90deg, #0ea5e9, #6366f1) !important;
+}
+
+.header .logo {
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.header .menu-icon,
+.header .anticon {
+  filter: drop-shadow(0 1px 1px rgba(255, 255, 255, 0.4)) !important;
+}
+
+/* ========== 主页 HomePage ========== */
+#homePage::after {
+  opacity: 0.22 !important;
+  mix-blend-mode: soft-light !important;
+}
+
+#homePage .input-wrapper {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) saturate(1.1) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(1.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08) !important;
+}
+
+#homePage .input-wrapper:hover,
+#homePage .input-wrapper:focus-within {
+  border-color: rgba(14, 165, 233, 0.55) !important;
+  box-shadow: 0 12px 40px rgba(14, 116, 179, 0.18) !important;
+}
+
+#homePage .main-input::placeholder {
+  color: rgba(14, 116, 179, 0.45) !important;
+}
+
+#homePage .plus-btn {
+  color: #0369a1 !important;
+  background: rgba(255, 255, 255, 0.25) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  box-shadow: 0 4px 16px rgba(14, 116, 179, 0.12) !important;
+}
+
+#homePage .plus-icon {
+  color: #0ea5e9 !important;
+}
+
+#homePage .model-icon-img {
+  filter: drop-shadow(0 2px 4px rgba(14, 165, 233, 0.35)) !important;
+}
+
+#homePage .model-selector-popup {
+  background: rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(10px) saturate(1.1) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(1.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
+  box-shadow: 0 16px 48px rgba(15, 23, 42, 0.12) !important;
+}
+
+#homePage .send-btn {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 56, 255, 0.72) 0%,
+    rgba(14, 165, 233, 0.65) 100%
+  ) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  box-shadow: 0 8px 28px rgba(14, 116, 179, 0.3) !important;
+}
+
+#homePage .send-btn:not(:disabled):hover {
+  background: linear-gradient(
+    135deg,
+    rgba(14, 165, 233, 0.75) 0%,
+    rgba(0, 56, 255, 0.68) 100%
+  ) !important;
+}
+
+#homePage .section {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.14) 100%
+  ) !important;
+  backdrop-filter: blur(10px) saturate(1.12) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(1.12) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+#homePage .quick-actions .ant-btn {
+  background: rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+/* ========== 管理后台搜索条 / 表格区 ========== */
+#appManagePage .search-container,
+#userManagePage .search-container {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) saturate(1.1) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(1.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08) !important;
+}
+
+#appManagePage .search-input,
+#userManagePage .search-input,
+#appManagePage .search-select .ant-select-selector,
+#userManagePage .search-select .ant-select-selector {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+/* ========== 登录 / 注册 / 重置 ========== */
+#userLoginPage .login-card,
+#userRegisterPage .register-card,
+#userResetPasswordPage .reset-card {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) saturate(1.1) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(1.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
+}
+
+#userLoginPage .shape,
+#userRegisterPage .shape,
+#userResetPasswordPage .shape {
+  background: rgba(255, 255, 255, 0.15) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+/* ========== 应用编辑 ========== */
+#appEditPage {
+  background: transparent !important;
+}
+
+#appEditPage .ant-card .ant-card-head {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22) !important;
+}
+
+#appEditPage .cover-preview {
+  background: rgba(255, 255, 255, 0.18) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+}
+
+/* ========== 个人主页 ========== */
+.user-profile-page {
+  background: transparent !important;
+}
+
+/* ========== 积分 / 邀请（a-card 全局玻璃样式已由 components.css 统一处理） ========== */
+
+/* ========== AppChat（old-optimized 等）全屏对话 ========== */
+.lovable-app-chat-page {
+  background: transparent !important;
+}
+
+.lovable-app-chat-page .lovable-header {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) saturate(1.12) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(1.12) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08) !important;
+}
+
+.lovable-app-chat-page .code-gen-badge {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 56, 255, 0.75) 0%,
+    rgba(14, 165, 233, 0.7) 100%
+  ) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.lovable-app-chat-page .header-btn,
+.lovable-app-chat-page .view-toggle-btn {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  color: var(--text-primary, #1e293b) !important;
+}
+
+.lovable-app-chat-page .header-btn-primary {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 56, 255, 0.72) 0%,
+    rgba(14, 165, 233, 0.65) 100%
+  ) !important;
+  color: #fff !important;
+}
+
+.lovable-app-chat-page .view-toggle-btn.active {
+  background: rgba(14, 165, 233, 0.35) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.lovable-app-chat-page .lovable-main,
+.lovable-app-chat-page .left-panel,
+.lovable-app-chat-page .chat-panel-container {
+  background: transparent !important;
+}
+
+.lovable-app-chat-page .messages-container {
+  background: transparent !important;
+}
+
+.lovable-app-chat-page .user-message .message-content {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 56, 255, 0.72) 0%,
+    rgba(14, 165, 233, 0.65) 100%
+  ) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  color: #fff !important;
+}
+
+.lovable-app-chat-page .ai-message .message-content {
+  background: rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.lovable-app-chat-page .input-wrapper {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
+}
+
+.lovable-app-chat-page .action-btn,
+.lovable-app-chat-page .stream-toggle,
+.lovable-app-chat-page .model-btn {
+  background: rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.lovable-app-chat-page .right-panel,
+.lovable-app-chat-page .code-panel-container,
+.lovable-app-chat-page .code-view-container,
+.lovable-app-chat-page .vscode-layout {
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+.lovable-app-chat-page .file-explorer,
+.lovable-app-chat-page .explorer-header,
+.lovable-app-chat-page .explorer-content {
+  background: rgba(255, 255, 255, 0.16) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.lovable-app-chat-page .code-content,
+.lovable-app-chat-page .editor-main,
+.lovable-app-chat-page .editor-container {
+  background: rgba(255, 255, 255, 0.88) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+.lovable-app-chat-page .file-tabs,
+.lovable-app-chat-page .status-bar,
+.lovable-app-chat-page .section-header,
+.lovable-app-chat-page .file-header {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.lovable-app-chat-page .preview-view-container,
+.lovable-app-chat-page .preview-container {
+  background: rgba(255, 255, 255, 0.12) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+.lovable-app-chat-page .resizer,
+.lovable-app-chat-page .vertical-resizer {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.lovable-app-chat-page .selected-element-alert {
+  background: rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.lovable-app-chat-page .model-selector-popup {
+  background: rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
+}
+
+/* 其它路由下的 AppChat 变体（保留 id 选择器，不影响未使用页面） */
+#appChatPage .header-bar,
+#appChatPageRefactored .header-bar {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}

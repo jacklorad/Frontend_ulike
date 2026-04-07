@@ -1,0 +1,80 @@
+/**
+ * 页面与聊天语义别名 — 单一映射到 variables.css 蓝紫体系
+ * （保留 Lovable 命名，供 lovable-theme / 聊天组件引用）
+ */
+:root {
+  /* 表面与背景（玻璃流体：底层透明，由磨砂面板叠在流体背景上） */
+  --surface-page: transparent;
+  --surface-elevated: rgba(255, 255, 255, 0.2);
+  --bg-primary: transparent;
+  --bg-secondary: rgba(255, 255, 255, 0.12);
+  --bg-tertiary: rgba(255, 255, 255, 0.18);
+  --bg-elevated: rgba(255, 255, 255, 0.22);
+
+  /* 文字 */
+  --text-primary: var(--gray-800);
+  --text-secondary: var(--gray-600);
+  --text-tertiary: var(--gray-500);
+  --text-inverse: var(--white);
+
+  /* 主题色（原 Lovable 橙 → 主站蓝紫） */
+  --color-primary: var(--primary-color);
+  --color-primary-hover: #3385ff;
+  --color-primary-active: var(--primary-dark);
+  --color-primary-light: #93c5fd;
+  --color-primary-lighter: var(--secondary-light);
+
+  --color-success: var(--success-color);
+  --color-warning: var(--warning-color);
+  --color-error: var(--error-color);
+  --color-info: var(--info-color);
+
+  /* 边框 */
+  --border-primary: rgba(0, 102, 255, 0.15);
+  --border-secondary: rgba(0, 102, 255, 0.08);
+  --border-focus: var(--primary-color);
+
+  /* 强调与 CTA */
+  --accent: var(--primary-color);
+  --accent-hover: var(--primary-dark);
+
+  /* 聊天气泡与强调渐变（替代原橙色渐变） */
+  --chat-user-bg: var(--button-gradient-primary);
+  --chat-gradient-strong: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+  --chat-gradient-strong-reverse: linear-gradient(135deg, var(--primary-light) 0%, var(--primary-color) 100%);
+  --chat-surface-highlight: linear-gradient(135deg, var(--bg-secondary) 0%, #dbeafe 100%);
+  --chat-user-text: var(--text-inverse);
+  --chat-ai-bg: rgba(255, 255, 255, 0.22);
+  --chat-ai-text: var(--text-primary);
+
+  /* 表单 */
+  --input-bg: var(--bg-elevated);
+  --input-border: var(--border-primary);
+  --input-focus-border: var(--border-focus);
+  --input-text: var(--text-primary);
+  --input-placeholder: var(--text-tertiary);
+
+  /* 滚动条（聊天区语义，蓝紫系） */
+  --scrollbar-track: var(--bg-secondary);
+  --scrollbar-thumb: rgba(0, 102, 255, 0.22);
+  --scrollbar-thumb-hover: rgba(0, 102, 255, 0.38);
+
+  /* 排版别名 → 主站字号 */
+  --font-sans: var(--font-family-primary);
+  --font-mono: var(--font-family-mono);
+  --text-xs: var(--font-size-xs);
+  --text-sm: var(--font-size-sm);
+  --text-base: var(--font-size-base);
+  --text-lg: var(--font-size-lg);
+  --text-xl: var(--font-size-xl);
+  --text-2xl: var(--font-size-2xl);
+  --text-3xl: var(--font-size-3xl);
+  --leading-tight: var(--line-height-tight);
+  --leading-normal: var(--line-height-normal);
+  --leading-relaxed: var(--line-height-relaxed);
+
+  /* 动画时长（供 lovable 工具类，避免与 --transition-* 整串值冲突） */
+  --transition-duration-fast: 150ms;
+  --transition-duration-base: 200ms;
+  --transition-duration-slow: 300ms;
+}
